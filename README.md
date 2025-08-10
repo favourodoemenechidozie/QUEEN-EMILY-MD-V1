@@ -1,9 +1,3 @@
-Alright — I’ll update **everything** so it’s fully branded for **Queen Emily MD**, with all links, image paths, and references pointing to your own version instead of Knight Bot’s.
-Since you didn’t give me your GitHub repo or image links yet, I’ll prepare it so you can just swap in your details later.
-
-Here’s the **complete updated README**:
-
----
 
 # 👑 Queen Emily MD v 1
 
@@ -11,7 +5,7 @@ This is a WhatsApp bot built using the **Baileys** library for group management,
 
 <div align="center"> 
   <a href="https://git.io/typing-svg"> 
-    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=ff33cc&center=true&width=910&height=100&lines=Queen+Emily+MD;Multi+Device+WhatsApp+Bot;Coded+By+Queen+Emily" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=ff33cc&center=true&width=910&height=100&lines=Queen+Emily+MD;Multi+Device+WhatsApp+Bot;Coded+By+C.O+TECH" alt="Typing SVG" />
   </a> 
 </div> 
 
@@ -150,12 +144,11 @@ Licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
 * C.O TECH (Main Owner)
 - [Professor](https://github.com/mruniquehacker) for source code base 
-- [Baileys](https://github.com/adiwajshing/Baileys)
+- [Baileys](https://github.com/adiwajshing/Baileys) for pair code 
 
 ---
 
 ## ⚠️ Warning
 
 This bot is unofficial. Use responsibly to avoid WhatsApp bans.
-
 
